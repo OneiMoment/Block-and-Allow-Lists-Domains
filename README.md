@@ -1,1 +1,1 @@
-# Block-List-Domains
+# Block And Allow Lists Of Domains
